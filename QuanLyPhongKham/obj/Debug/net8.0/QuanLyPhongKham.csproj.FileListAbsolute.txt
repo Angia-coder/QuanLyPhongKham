@@ -1,0 +1,14 @@
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\bin\Debug\net8.0\QuanLyPhongKham.exe
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\bin\Debug\net8.0\QuanLyPhongKham.deps.json
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\bin\Debug\net8.0\QuanLyPhongKham.runtimeconfig.json
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\bin\Debug\net8.0\QuanLyPhongKham.dll
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\bin\Debug\net8.0\QuanLyPhongKham.pdb
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\QuanLyPhongKham.GeneratedMSBuildEditorConfig.editorconfig
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\QuanLyPhongKham.AssemblyInfoInputs.cache
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\QuanLyPhongKham.AssemblyInfo.cs
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\QuanLyPhongKham.csproj.CoreCompileInputs.cache
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\QuanLyPhongKham.dll
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\refint\QuanLyPhongKham.dll
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\QuanLyPhongKham.pdb
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\QuanLyPhongKham.genruntimeconfig.cache
+D:\GitHub\Git\Projects\QuanLyPhongKham\QuanLyPhongKham\QuanLyPhongKham\obj\Debug\net8.0\ref\QuanLyPhongKham.dll
